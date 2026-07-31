@@ -9,7 +9,7 @@ import {
 } from 'lucide-react';
 
 // IMPORT THE SMART NAVBAR HERE
-import Navbar from '../components/navbar'; 
+import Navbar from '../components/Navbar'; 
 
 // Reusable animated gradient background for cards
 const GradientGlow = () => (
